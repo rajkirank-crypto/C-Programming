@@ -1,0 +1,23 @@
+// given character of vowel or cons
+void main()
+{
+  char ch;
+  clrscr();
+  printf("Enter char:");
+  scanf("%c",&ch);
+  if(ch=='a' || ch=='e' || ch=='i'|| ch=='o' || ch=='u')
+  {
+    printf("Given char is vowel");
+  }
+  else
+  {
+    printf("Given char is consonent");
+  }
+  getch();
+}
+
+
+
+
+
+
